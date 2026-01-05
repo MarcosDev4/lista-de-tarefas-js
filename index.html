@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="Pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="./css/style.css">
+</head>
+<body>
+    <div class="layout">
+      <header class="header"> <!-- Começo do header-->
+        <button class="btn-modal" id="btn-modal"> Novo item+</button>
+      </header>
+      <aside class="aside"> <!--começo da barra lateral--> 
+        <section class="section-aside"> 
+          <h3>PROGRESSO</h3>
+          <p>Tarefas Concluidas</p>
+          <div class="progress-bar">
+           <div class="progress" id="progress-bar"></div>
+          </div>
+          <div class="task-end" id="task">
+            <p id="progress-p">0 de 10 concluídas</p>
+          </div>
+        
+        </section>
+        <div class="info">
+          <h3>Tarefas Feitas Anteriomente</h3>
+          <p id="info-amount" class="info-before">0/0</p>
+          <p id="info-text">Sem tarefas feitas anteriomente</p>
+         </div>
+      </aside>
+      <main class="main"> <!-- Começo do Main-->
+        <section class="section-main">
+          <h2>Tarefas para fazer</h2>
+          <ul class="itens-main" id="itens-box">
+            <!-- <li class="item">
+             <div class="item-left">
+              <div class="icon"></div>
+              <p class="text">Estudar</p>
+             </div>
+             <button class="btn-delete">Delete</button>
+            </li> -->
+            
+          </ul>
+        </section>
+      </main>
+    
+    </div>
+   <div class="modal" id="modal">
+    <div class="modal-content">
+      <h2>Adicionar Item+</h2>
+      <input class="input-item" type="text" name="" id="input-item" placeholder="Escreva o conteudo do novo item...">
+      <div class="btn-options">
+        <button id="btn-cancel" class="btn-cancel">Cancelar</button>
+        <button id="btn-submit" class="btn-submit">Enviar</button>
+      </div>
+    </div>
+   </div>
+   <script>
+    
+    
+    
+   </script>
+   <script type="module" src="main.js"></script>
+</body>
+</html>
